@@ -28,7 +28,7 @@ As atualizações são assinadas e verificadas pelo Tauri Updater.
 
 | | |
 |---|---|
-| Desenvolvimento | Kixuri Studio |
+| Desenvolvimento | Kizuri Studio |
 | Conceito original | BobDeveloperCub |
 
-© 2026 Kixuri Studio. Todos os direitos reservados.
+© 2026 Kizuri Studio. Todos os direitos reservados.
